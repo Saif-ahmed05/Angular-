@@ -1,0 +1,8 @@
+<div>
+    <!-- Pass the @Input() id as parameter -->
+    <button [class.active]="selected"(click)="OnselectUser(user.id)">
+      <img [src]="userimg" />
+      <span>{{user.name }}</span>
+    </button>
+  </div>
+  
